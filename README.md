@@ -601,6 +601,7 @@ flowchart LR
 * [FaceDetection-DSFD](https://github.com/Tencent/FaceDetection-DSFD) `[ObjDet]` Tencent's state-of-the-art face detector.
 * [Object-Detection-Metrics](https://github.com/rafaelpadilla/Object-Detection-Metrics) `[ObjDet]` The most popular metrics used to evaluate object detection algorithms.
 * [SAHI](https://github.com/obss/sahi) `[ObjDet]` `[ObjSeg]` Lightweight vision library for large-scale object detection and instance segmentation.
+* [EASI](https://github.com/RajChaudhary01/EASI) `[ObjDet]` GPU-native sliced inference for small object detection on high-resolution images, with batched tiling and seam-aware box merging (PyTorch, Ultralytics, torchvision, Hugging Face).
 * [yolov5](https://github.com/ultralytics/yolov5) `[ObjDet]` Ultralytics' YOLOv5 object detection framework.
 * [darknet](https://github.com/AlexeyAB/darknet) `[ObjDet]` YOLOv4 / Scaled-YOLOv4 / YOLOv3 / YOLOv2 implementations.
 * [U-2-Net](https://github.com/xuebinqin/U-2-Net) `[ObjDet]` U²-Net: nested U-structure architecture for salient object detection.
